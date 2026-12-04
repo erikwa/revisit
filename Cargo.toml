@@ -1,0 +1,7 @@
+[package]
+name = "revisit"
+version = "0.0.1"
+edition = "2024"
+description = "Read what your agents wrote, and see what changed since you last looked."
+license = "MIT"
+repository = "https://github.com/erikwa/revisit"
